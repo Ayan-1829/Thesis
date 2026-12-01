@@ -64,10 +64,13 @@
 <p class="kicker">Before we start</p><h2>Why this matters</h2><div class="hook"><p class="q">An intrusion detector scores 99.9% on a public dataset. On a real network it raises 5,000 false alarms a day, and the admin switches it off by Friday.</p><p>Security research is adversarial and practical: realistic threat models, recent data, few false alarms and robustness to attackers who adapt. It also has strict legal and ethical limits.</p><p>This chapter maps the field and shows how to do security research that is credible and responsible.</p></div>
 </div></section>
 <section class="slide " data-title="In this chapter" aria-label="In this chapter" tabindex="-1"><div class="slide-inner">
-<p class="kicker">Outline · chapter 16</p><h2>In this chapter</h2><p class="muted">Select a section to jump to it.</p><ol class="outline-list"><li><a href="#s=4">The field</a></li><li><a href="#s=6">Methods</a></li><li><a href="#s=10">Data and evaluation</a></li><li><a href="#s=12">Tools and venues</a></li><li><a href="#s=14">Thesis ideas</a></li></ol>
+<p class="kicker">Outline · chapter 16</p><h2>In this chapter</h2><p class="muted">Select a section to jump to it.</p><ol class="outline-list"><li><a href="#s=4">The field</a></li><li><a href="#s=7">Methods</a></li><li><a href="#s=11">Data and evaluation</a></li><li><a href="#s=13">Tools and venues</a></li><li><a href="#s=15">Thesis ideas</a></li></ol>
 </div></section>
-<section class="slide " data-title="What security research studies" aria-label="What security research studies" tabindex="-1"><div style="zoom:0.93;" class="slide-inner">
-<p class="kicker">Section 1 of 5</p><h2>What security research studies</h2><p><b>Cybersecurity</b> research studies how systems are attacked and how to defend them: finding vulnerabilities, detecting intrusions and malware, designing secure protocols and cryptography, protecting privacy, and understanding the human side of security. It is <b>adversarial</b>: a defence is only as good as the strongest realistic attack against it.</p><p class="small muted">Rest on a branch of the map for a description.</p><figure class="fig" data-fig="map-sec"></figure>
+<section class="slide " data-title="What security research studies" aria-label="What security research studies" tabindex="-1"><div class="slide-inner">
+<p class="kicker">Section 1 of 5</p><h2>What security research studies</h2><p><b>Cybersecurity</b> research studies how systems are attacked and how to defend them: finding vulnerabilities, detecting intrusions and malware, designing secure protocols and cryptography, protecting privacy, and understanding the human side of security. It is <b>adversarial</b>: a defence is only as good as the strongest realistic attack against it.</p>
+</div></section>
+<section class="slide " data-title="Map of security research" aria-label="Map of security research" tabindex="-1"><div class="slide-inner">
+<p class="kicker">Section 1 of 5</p><h2>Map of security research</h2><p class="small muted">Rest on any box for a description and an example thesis question.</p><figure class="fig" data-fig="map-sec"></figure>
 </div></section>
 <section class="slide " data-title="Typical research problems" aria-label="Typical research problems" tabindex="-1"><div class="slide-inner">
 <p class="kicker">Section 1 of 5</p><h2>Typical research problems</h2><div class="scrollx"><table class="doc"><thead><tr><th>Area</th><th>Example thesis question</th></tr></thead><tbody><tr><td>Intrusion detection</td><td>Does a model trained on one network’s traffic detect attacks on another network, and what reduces false alarms?</td></tr><tr><td>Malware analysis</td><td>Can static features of Android apps detect malware families not seen during training?</td></tr><tr><td>Phishing and fraud</td><td>Do URL and page features detect Bangla-language phishing sites better than global blocklists?</td></tr><tr><td>Web and software security</td><td>How common are OWASP Top 10 vulnerabilities in local government websites (with permission)?</td></tr><tr><td>Cryptography in practice</td><td>What is the performance cost of post-quantum key exchange on low-power IoT devices?</td></tr><tr><td>Privacy</td><td>Which personal data do popular Bangladeshi apps send to third parties?</td></tr><tr><td>Usable security</td><td>Why do users ignore SMS fraud warnings, and which wording works better?</td></tr><tr><td>Adversarial ML</td><td>How easily can small changes fool a malware or spam classifier?</td></tr></tbody></table></div>
@@ -126,7 +129,7 @@
 </main>
 <footer class="deck-foot">
   <button type="button" class="btn" id="prev">Previous</button>
-  <span class="counter" id="counter">1 / 22</span>
+  <span class="counter" id="counter">1 / 23</span>
   <button type="button" class="btn pri" id="next">Next</button>
 </footer>
 <aside id="slide-menu" hidden aria-label="Slide list"><div class="menu-head"><h3>Slides in this chapter</h3><button type="button" id="btn-menu-close" class="menu-close" aria-label="Close slide list">&#10005;</button></div></aside>

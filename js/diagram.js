@@ -185,8 +185,15 @@ const D = (() => {
   }
   function show(el) {
     if (!el.isConnected) return;
-    const b = bubble(), raw = el.getAttribute('data-tip'), h = html(raw);
+    const b = bubble(), raw = el.getAttribute('data-tip'), h = html(raw), hd = el.getAttribute('data-tip-h');
     if (h != null) b.innerHTML = h; else b.textContent = raw;
+    /* field maps: the box's name as a heading, and the example thesis question on its own line */
+    if (hd) {
+      const body = b.innerHTML.replace(/\s*(Example thesis:|উদাহরণ থিসিস:)\s*/, '</span><span class="tip-ex"><b>$1</b> ');
+      b.innerHTML = '<b class="tip-h"></b><span>' + body + '</span>';
+      b.querySelector('.tip-h').textContent = hd;
+    }
+    b.classList.toggle('rich', !!hd);
     b.lang = document.documentElement.getAttribute('data-lang') === 'bn' ? 'bn' : 'en';
     b.classList.remove('below'); b.style.left = '0px'; b.style.top = '0px'; b.classList.add('on');
     const r = el.getBoundingClientRect(), bw = b.offsetWidth, bh = b.offsetHeight;

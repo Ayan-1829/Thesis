@@ -20,23 +20,23 @@ and managing the thesis year. Every chapter is a slide deck with figures, intera
 | 9 | [Research Ethics and Integrity](topics/09-research-ethics-and-integrity.html) | 21 |
 | 10 | [Writing the Thesis](topics/10-writing-the-thesis.html) | 24 |
 | 11 | [Presenting, Defending and Publishing](topics/11-presenting-defending-publishing.html) | 22 |
-| 12 | [Machine Learning](topics/12-machine-learning.html) | 23 |
-| 13 | [Artificial Intelligence and Generative AI](topics/13-ai-and-generative-ai.html) | 22 |
-| 14 | [Natural Language Processing](topics/14-natural-language-processing.html) | 23 |
-| 15 | [Computer Vision and Image Processing](topics/15-computer-vision-and-image-processing.html) | 23 |
-| 16 | [Cybersecurity](topics/16-cybersecurity.html) | 22 |
-| 17 | [Biomedical and Health Informatics](topics/17-biomedical-and-health-informatics.html) | 22 |
-| 18 | [Data Science, Data Mining and Information Retrieval](topics/18-data-science-and-information-retrieval.html) | 22 |
-| 19 | [IoT, Networks and Edge Computing](topics/19-iot-networks-and-edge-computing.html) | 22 |
-| 20 | [Software Engineering Research](topics/20-software-engineering-research.html) | 22 |
-| 21 | [Human–Computer Interaction](topics/21-human-computer-interaction.html) | 22 |
-| 22 | [Computer Architecture and Digital Hardware Design](topics/22-computer-architecture-and-hardware-design.html) | 23 |
+| 12 | [Machine Learning](topics/12-machine-learning.html) | 24 |
+| 13 | [Artificial Intelligence and Generative AI](topics/13-ai-and-generative-ai.html) | 23 |
+| 14 | [Natural Language Processing](topics/14-natural-language-processing.html) | 24 |
+| 15 | [Computer Vision and Image Processing](topics/15-computer-vision-and-image-processing.html) | 24 |
+| 16 | [Cybersecurity](topics/16-cybersecurity.html) | 23 |
+| 17 | [Biomedical and Health Informatics](topics/17-biomedical-and-health-informatics.html) | 23 |
+| 18 | [Data Science, Data Mining and Information Retrieval](topics/18-data-science-and-information-retrieval.html) | 23 |
+| 19 | [IoT, Networks and Edge Computing](topics/19-iot-networks-and-edge-computing.html) | 23 |
+| 20 | [Software Engineering Research](topics/20-software-engineering-research.html) | 23 |
+| 21 | [Human–Computer Interaction](topics/21-human-computer-interaction.html) | 23 |
+| 22 | [Computer Architecture and Digital Hardware Design](topics/22-computer-architecture-and-hardware-design.html) | 24 |
 | 23 | [Qualitative and Mixed Methods](topics/23-qualitative-and-mixed-methods.html) | 24 |
 | 24 | [Managing Your Thesis Year](topics/24-managing-your-thesis.html) | 22 |
 
 Also: [a worked thesis](worked-thesis.html), [practice](practice.html), [quick reference](reference.html), [glossary](glossary.html),
 [milestone checklists and templates](milestones.html), [resources](resources.html), [course outline](course.html), [search](search.html)
-and the [changelog](changelog.html). Version 1.3, last updated 26 November 2026.
+and the [changelog](changelog.html). Version 1.4, last updated 1 December 2026.
 
 Static HTML, CSS and JavaScript; no build step is needed to view it. Independent teaching notes, free to use for study.
 Found a mistake? Use the Feedback button at the top of any page of the site.

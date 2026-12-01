@@ -953,6 +953,9 @@ body.deck-page .slide :where(.yn,.g-wk,.rm-lab,.tl-err,.tex-log){font-size:var(-
 .dg-tipbox.below::after{bottom:auto;top:-7px}
 .dg-tipbox:lang(bn){font-family:'Noto Sans Bengali',var(--f-accessible)}
 @media (prefers-reduced-motion:reduce){.dg-tipbox{transition:none}}
+.dg-tipbox.rich{max-width:min(460px,calc(100vw - 20px))}
+.dg-tipbox .tip-h{display:block;margin-bottom:4px;font-weight:700}
+.dg-tipbox .tip-ex{display:block;margin-top:8px;padding-top:8px;border-top:1px solid color-mix(in srgb,currentColor 30%,transparent)}
 /* ---- example SRS document (example-srs.html): a paper-like page, printable ---- */
 .doc-actions{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
 .srs-doc{max-width:980px;margin:0 auto 40px;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:clamp(20px,4vw,56px);box-shadow:0 10px 30px rgba(0,0,0,.08);counter-reset:fig}

@@ -64,10 +64,13 @@
 <p class="kicker">Before we start</p><h2>Why this matters</h2><div class="hook"><p class="q">A model scores 99% on plant-disease photos taken in a lab. On a farmer’s cracked phone, under the afternoon sun in the field, it scores 60%.</p><p>That gap between benchmark images and the real world is where much useful vision research for local problems lies. Closing it, or even measuring it well, makes a strong thesis.</p><p>This chapter introduces image processing and computer vision: tasks, methods, data, evaluation and ideas.</p></div>
 </div></section>
 <section class="slide " data-title="In this chapter" aria-label="In this chapter" tabindex="-1"><div class="slide-inner">
-<p class="kicker">Outline · chapter 15</p><h2>In this chapter</h2><p class="muted">Select a section to jump to it.</p><ol class="outline-list"><li><a href="#s=4">The field</a></li><li><a href="#s=6">Methods</a></li><li><a href="#s=10">Data and evaluation</a></li><li><a href="#s=12">Tools and venues</a></li><li><a href="#s=14">Thesis ideas</a></li></ol>
+<p class="kicker">Outline · chapter 15</p><h2>In this chapter</h2><p class="muted">Select a section to jump to it.</p><ol class="outline-list"><li><a href="#s=4">The field</a></li><li><a href="#s=7">Methods</a></li><li><a href="#s=11">Data and evaluation</a></li><li><a href="#s=13">Tools and venues</a></li><li><a href="#s=15">Thesis ideas</a></li></ol>
 </div></section>
 <section class="slide " data-title="What vision and image-processing research studies" aria-label="What vision and image-processing research studies" tabindex="-1"><div class="slide-inner">
-<p class="kicker">Section 1 of 5</p><h2>What vision and image-processing research studies</h2><p><b>Image processing</b> transforms images: denoising, enhancement, compression, edge detection. <b>Computer vision</b> extracts meaning: what is in the image, where, and what is happening in a video. Applications range from agriculture and medicine to traffic, document reading and robotics.</p><p class="small muted">Rest on a branch of the map for a description.</p><figure class="fig" data-fig="map-cv"></figure>
+<p class="kicker">Section 1 of 5</p><h2>What vision and image-processing research studies</h2><p><b>Image processing</b> transforms images: denoising, enhancement, compression, edge detection. <b>Computer vision</b> extracts meaning: what is in the image, where, and what is happening in a video. Applications range from agriculture and medicine to traffic, document reading and robotics.</p>
+</div></section>
+<section class="slide " data-title="Map of vision and image-processing research" aria-label="Map of vision and image-processing research" tabindex="-1"><div class="slide-inner">
+<p class="kicker">Section 1 of 5</p><h2>Map of vision and image-processing research</h2><p class="small muted">Rest on any box for a description and an example thesis question.</p><figure class="fig" data-fig="map-cv"></figure>
 </div></section>
 <section class="slide " data-title="Typical research problems" aria-label="Typical research problems" tabindex="-1"><div class="slide-inner">
 <p class="kicker">Section 1 of 5</p><h2>Typical research problems</h2><div class="scrollx"><table class="doc"><thead><tr><th>Task</th><th>Example thesis question</th></tr></thead><tbody><tr><td>Classification</td><td>Can a lightweight CNN identify five rice-leaf diseases from phone photos taken in the field?</td></tr><tr><td>Object detection</td><td>How accurately does YOLO detect rickshaws and CNG auto-rickshaws in Dhaka traffic video at night?</td></tr><tr><td>Segmentation</td><td>Does U-Net segment flood water in satellite images better than thresholding?</td></tr><tr><td>OCR and documents</td><td>How well does open OCR read handwritten Bangla forms, and does synthetic data help?</td></tr><tr><td>Image restoration</td><td>Can a model enhance low-light images from cheap CCTV cameras for later detection?</td></tr><tr><td>Video understanding</td><td>Can action recognition detect falls of elderly people from home cameras?</td></tr><tr><td>Robustness and efficiency</td><td>How much does accuracy drop with blur and rain, and can augmentation recover it?</td></tr></tbody></table></div>
@@ -129,7 +132,7 @@
 </main>
 <footer class="deck-foot">
   <button type="button" class="btn" id="prev">Previous</button>
-  <span class="counter" id="counter">1 / 23</span>
+  <span class="counter" id="counter">1 / 24</span>
   <button type="button" class="btn pri" id="next">Next</button>
 </footer>
 <aside id="slide-menu" hidden aria-label="Slide list"><div class="menu-head"><h3>Slides in this chapter</h3><button type="button" id="btn-menu-close" class="menu-close" aria-label="Close slide list">&#10005;</button></div></aside>
