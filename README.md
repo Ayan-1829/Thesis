@@ -11,32 +11,32 @@ and managing the thesis year. Every chapter is a slide deck with figures, intera
 |---|---|---|
 | 1 | [What a Thesis Is and How It Works](topics/01-what-a-thesis-is.html) | 27 |
 | 2 | [Choosing a Topic and Research Questions](topics/02-topics-and-research-questions.html) | 25 |
-| 3 | [Searching the Literature](topics/03-searching-the-literature.html) | 22 |
-| 4 | [Selecting and Judging Papers](topics/04-selecting-and-judging-papers.html) | 21 |
+| 3 | [Searching the Literature](topics/03-searching-the-literature.html) | 24 |
+| 4 | [Selecting and Judging Papers](topics/04-selecting-and-judging-papers.html) | 22 |
 | 5 | [Reading Papers and Managing Notes](topics/05-reading-papers.html) | 21 |
-| 6 | [Writing the Literature Review](topics/06-writing-the-literature-review.html) | 21 |
+| 6 | [Writing the Literature Review](topics/06-writing-the-literature-review.html) | 22 |
 | 7 | [Designing Your Methodology](topics/07-designing-your-methodology.html) | 23 |
-| 8 | [Experiments, Statistics and Reproducibility](topics/08-experiments-and-evaluation.html) | 28 |
+| 8 | [Experiments, Statistics and Reproducibility](topics/08-experiments-and-evaluation.html) | 29 |
 | 9 | [Research Ethics and Integrity](topics/09-research-ethics-and-integrity.html) | 21 |
 | 10 | [Writing the Thesis](topics/10-writing-the-thesis.html) | 24 |
 | 11 | [Presenting, Defending and Publishing](topics/11-presenting-defending-publishing.html) | 22 |
 | 12 | [Machine Learning](topics/12-machine-learning.html) | 24 |
-| 13 | [Artificial Intelligence and Generative AI](topics/13-ai-and-generative-ai.html) | 23 |
+| 13 | [Artificial Intelligence and Generative AI](topics/13-ai-and-generative-ai.html) | 25 |
 | 14 | [Natural Language Processing](topics/14-natural-language-processing.html) | 24 |
-| 15 | [Computer Vision and Image Processing](topics/15-computer-vision-and-image-processing.html) | 24 |
-| 16 | [Cybersecurity](topics/16-cybersecurity.html) | 23 |
-| 17 | [Biomedical and Health Informatics](topics/17-biomedical-and-health-informatics.html) | 23 |
+| 15 | [Computer Vision and Image Processing](topics/15-computer-vision-and-image-processing.html) | 25 |
+| 16 | [Cybersecurity](topics/16-cybersecurity.html) | 25 |
+| 17 | [Biomedical and Health Informatics](topics/17-biomedical-and-health-informatics.html) | 24 |
 | 18 | [Data Science, Data Mining and Information Retrieval](topics/18-data-science-and-information-retrieval.html) | 23 |
-| 19 | [IoT, Networks and Edge Computing](topics/19-iot-networks-and-edge-computing.html) | 23 |
-| 20 | [Software Engineering Research](topics/20-software-engineering-research.html) | 23 |
+| 19 | [IoT, Networks and Edge Computing](topics/19-iot-networks-and-edge-computing.html) | 24 |
+| 20 | [Software Engineering Research](topics/20-software-engineering-research.html) | 24 |
 | 21 | [Human–Computer Interaction](topics/21-human-computer-interaction.html) | 23 |
 | 22 | [Computer Architecture and Digital Hardware Design](topics/22-computer-architecture-and-hardware-design.html) | 24 |
-| 23 | [Qualitative and Mixed Methods](topics/23-qualitative-and-mixed-methods.html) | 24 |
-| 24 | [Managing Your Thesis Year](topics/24-managing-your-thesis.html) | 22 |
+| 23 | [Qualitative and Mixed Methods](topics/23-qualitative-and-mixed-methods.html) | 25 |
+| 24 | [Managing Your Thesis Year](topics/24-managing-your-thesis.html) | 23 |
 
 Also: [a worked thesis](worked-thesis.html), [practice](practice.html), [quick reference](reference.html), [glossary](glossary.html),
 [milestone checklists and templates](milestones.html), [resources](resources.html), [course outline](course.html), [search](search.html)
-and the [changelog](changelog.html). Version 1.4, last updated 1 December 2026.
+and the [changelog](changelog.html). Version 1.5, last updated 4 December 2026.
 
 Static HTML, CSS and JavaScript; no build step is needed to view it. Independent teaching notes, free to use for study.
 Found a mistake? Use the Feedback button at the top of any page of the site.

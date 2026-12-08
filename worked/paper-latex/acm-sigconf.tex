@@ -1,0 +1,216 @@
+% ACM sigconf version of the worked-thesis paper, generated from the same source as paper.html.
+% Compile on Overleaf or with pdflatex + bibtex; put figures/*.pdf and refs.bib beside this file.
+% For double-blind review use \documentclass[sigconf,review,anonymous]{acmart}
+\documentclass[sigconf]{acmart}
+\acmConference[Conference acronym 'XX]{Conference name}{Month Day--Day, Year}{City, Country}
+
+\begin{document}
+
+\title{Where Does 99\% Come From? A Replication of Early-Stage Diabetes Prediction on the Sylhet Dataset}
+
+\author{Student Name}
+\affiliation{%
+  \institution{Green University of Bangladesh}
+  \city{Dhaka}
+  \country{Bangladesh}}
+\email{student@example.edu}
+
+\author{Supervisor Name}
+\affiliation{%
+  \institution{Green University of Bangladesh}
+  \city{Dhaka}
+  \country{Bangladesh}}
+\email{supervisor@example.edu}
+
+\begin{abstract}
+An arXiv study reports that a Random Forest predicts early-stage diabetes with 99\% accuracy on the public Sylhet dataset of 520 patients. We replicate it. With the study’s own protocol — one random 312/208 split — Random Forest averages 0.973 over 100 splits (range 0.942–0.995), so the reported value is reproducible but is one draw from a range. We find that 269 of the 520 records duplicate another record exactly; on average 62\% of test records therefore have a copy in the training set. Random Forest classifies those copies perfectly, and reaches 0.928 on the rest. The study’s SVM result (0.62) reflects unscaled features: the model predicts the majority class for every record, and scaling raises it to 0.956. Evaluated on the 251 unique records with repeated, nested cross-validation, Random Forest reaches a balanced accuracy of 0.914 (95\% CI 0.864–0.964), and a two-symptom rule — Polyuria or Polydipsia — reaches 0.873, a difference that is not statistically significant. Results on this dataset should be reported on unique records with repeated cross-validation and confidence intervals; we release code that regenerates every number.
+\end{abstract}
+
+\ccsdesc[500]{Computing methodologies~Machine learning}
+\ccsdesc[300]{Applied computing~Health informatics}
+\ccsdesc[100]{General and reference~Evaluation}
+
+\keywords{diabetes prediction, replication, data leakage, duplicate records, cross-validation, model evaluation}
+
+\maketitle
+
+\section{Introduction}
+
+Machine learning studies of diabetes risk often report accuracies close to 100\% on small public datasets. Such numbers are attractive — they appear in abstracts, slides and student theses — but they are only as good as the evaluation behind them. A model tested on records it has effectively seen in training, or tuned on its own test set, will look better than it would on new patients~\cite{kaufman2012,kapoor2023}.
+
+
+We replicate one such study. Vakil et al.~\cite{vakil2021} compare six classifiers on the Early Stage Diabetes Risk Prediction dataset collected at Sylhet Diabetes Hospital, Bangladesh~\cite{islam2020,uci529}, and report that a Random Forest~\cite{breiman2001} reaches 99\% accuracy. The study is open access, uses public data and gives enough detail to attempt a reproduction, which makes it a useful test case.
+
+
+We ask three questions. \textbf{RQ1:} can the reported accuracies be reproduced with the study’s own protocol, and how stable are they across random splits? \textbf{RQ2:} how much of the accuracy comes from records that occur in both training and test data, and from choices made on the test set? \textbf{RQ3:} under leakage-aware evaluation, how do the models compare with each other and with a simple two-symptom rule?
+
+
+Our contributions are: a reproduction repeated over 100 splits; a breakdown of the reported figure into the effects of duplicates, the single split and test-set choices, including an explanation of the study’s SVM result; a leakage-aware comparison of nine models and baselines with corrected confidence intervals and tests; and code that regenerates every number.
+
+
+\section{Background and related work}
+
+The dataset contains 520 questionnaire records with age, gender and 14 yes/no symptoms, labelled positive (320) or negative (200) for diabetes~\cite{islam2020,uci529}. Its creators report Random Forest as the best of three classifiers. Vakil et al.~\cite{vakil2021} add decision trees, KNN, SVM, a neural network and XGBoost~\cite{chen2016}, and explain predictions with SHAP; their reported accuracies range from 0.62 (SVM) to 0.99 (Random Forest).
+
+
+Data leakage — information in the training process that would not be available when the model is used — is a leading cause of irreproducible results in machine-learning-based science; duplicated records shared between training and test sets are one of its forms~\cite{kaufman2012,kapoor2023}. Selecting hyper-parameters on the data used to report performance biases the estimate upwards~\cite{varma2006}. Reporting guidelines for clinical prediction models ask for the evaluation design, uncertainty and the handling of data to be stated in full~\cite{collins2024}.
+
+
+Most relevant is a recent preprint by Marin-Rodriguez et al.~\cite{marin2026}, which audits this dataset with row-level and profile-grouped cross-validation and finds that row-level evaluation reproduces the 97–98\% accuracies in the literature while overstating performance. Our work is complementary: rather than auditing the dataset as a whole, we replicate one published protocol and attribute its result to specific evaluation choices, and we compare against a symptom rule. Our duplicate count agrees with theirs.
+
+
+\section{Methods}
+
+\subsection{Data}
+
+We used the UCI file \texttt{diabetes\_data\_upload.csv}~\cite{uci529}. Yes/No answers and gender were encoded as 0/1; age was kept in years. We counted exact duplicates over all 16 predictors: 269 records repeat an earlier one, leaving 251 unique profiles (173 positive, 78 negative); no profile occurs with both labels.
+
+
+\subsection{Part A: reproduction}
+
+Following the base study, we shuffled the records, trained on the first 312 and tested on the remaining 208, and repeated this with 100 seeds. Models were Random Forest and a decision tree with library defaults; an RBF SVM on unscaled features; XGBoost with learning rate 0.01; KNN with k chosen from 1–39 by test error, as the study’s error-versus-k figure suggests; and a 16-128-64-1 neural network trained for 250 iterations, reporting the best of three runs. Where the study is silent we used library defaults (XGBoost: 100 trees; neural network: default Adam learning rate, because the stated rate of 0.30 is given ``in general'' for all algorithms). For every split we also recorded which test records have an identical copy among the training records.
+
+
+\subsection{Part B: leakage-aware evaluation}
+
+On the unique records we ran stratified 5-fold cross-validation repeated 10 times (50 test folds). Hyper-parameters were tuned by an inner 5-fold grid search on the training folds only~\cite{varma2006}. We compared a majority-class baseline; the rule \emph{predict positive if Polyuria or Polydipsia}; logistic regression, a decision tree, Random Forest (300 trees), KNN, an RBF SVM and a 128-64 neural network (L2 penalty tuned over 0.0001, 0.001 and 0.01), all on features scaled to [0, 1] where relevant; and XGBoost (300 trees, depth 3, learning rate 0.05). All models used scikit-learn~\cite{pedregosa2011} except XGBoost~\cite{chen2016}. As a sensitivity analysis we repeated the evaluation on all 520 records with folds grouped by profile, so that identical records never occur in both training and test folds.
+
+
+\subsection{Metrics and statistics}
+
+The primary metric, fixed before the experiments, is balanced accuracy, because the unique records are 69\% positive. We also report accuracy, sensitivity, specificity and ROC AUC as mean $\pm$ standard deviation over the 50 folds. Ninety-five per cent intervals and four planned comparisons (Random Forest vs logistic regression, vs the rule and vs XGBoost; logistic regression vs the rule) use the corrected resampled t statistic of Nadeau and Bengio~\cite{nadeau2003}, which accounts for overlapping training sets; p-values are Holm-adjusted. Feature importance is permutation importance on held-out folds.
+
+
+\section{Results}
+
+\subsection{Reproduction (RQ1)}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Accuracy reported by the base study and reproduced with its protocol (one random 312/208 split). Ours: seed 0, and mean $\pm$ sd and range over 100 splits.}
+\label{tab:repro}
+\begin{tabular}{lrrrr}
+\toprule
+Model & Reported & Seed 0 & 100 splits & Range \\
+\midrule
+Random Forest & 0.99 & 0.971 & 0.973 $\pm$ 0.012 & 0.942–0.995 \\
+Decision Tree & 0.96 & 0.957 & 0.950 $\pm$ 0.018 & 0.909–0.990 \\
+ANN & 0.98 & 0.962 & 0.950 $\pm$ 0.015 & 0.904–0.981 \\
+KNN & 0.92 & 0.913 & 0.910 $\pm$ 0.019 & 0.870–0.962 \\
+SVM & 0.62 & 0.606 & 0.620 $\pm$ 0.024 & 0.558–0.663 \\
+XGBoost & 0.97 & 0.947 & 0.926 $\pm$ 0.020 & 0.865–0.971 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Table 1 shows that five of six accuracies are reproduced closely. Random Forest averages 0.973 and exceeds 0.985 in 24\% of splits (Fig. 1): the reported 0.99 is attainable but is one draw from a spread of several points. XGBoost is the exception (0.926 versus 0.97), which we attribute to the unstated number of trees.
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig1-splits.pdf}
+\caption{Test accuracy over 100 random 312/208 splits made as in the base study. Diamonds: values reported in the base study.}
+\label{fig:splits}
+\end{figure}
+
+\subsection{Sources of optimism (RQ2)}
+
+On average 62.4\% of test records have an identical copy in the training records. Random Forest is correct on all of them in every split, and reaches 0.928 $\pm$ 0.031 on the remaining records (Fig. 2). Choosing k on the test error selects k = 1 in 98\% of splits, consistent with nearest neighbours being exact copies. Reporting the best of three neural-network runs adds 0.008 to the mean of the runs.
+
+
+The unscaled SVM predicts the positive class for every test record in every split; its accuracy, 0.620, equals the share of positive records in the test sets. Age (16–90) dominates the RBF kernel’s distances when every other feature is 0 or 1. Scaling features to [0, 1] raises the SVM’s accuracy to 0.956 $\pm$ 0.014 under the same protocol.
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig2-seen.pdf}
+\caption{Random Forest accuracy on test records that do and do not have an identical copy among the training records (100 splits).}
+\label{fig:seen}
+\end{figure}
+
+\subsection{Leakage-aware comparison (RQ3)}
+
+\begin{table*}[t]
+\centering
+\small
+\caption{Leakage-aware results on the 251 unique records: stratified 5-fold CV repeated 10 times with nested tuning. Mean $\pm$ sd over 50 folds; BA = balanced accuracy, with corrected 95\% interval.}
+\label{tab:dedup}
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Accuracy & BA & BA 95\% CI & Sensitivity & Specificity & AUC \\
+\midrule
+Majority class & 0.689 & 0.500 & 0.500–0.500 & 1.000 & 0.000 & 0.500 \\
+Rule: Polyuria or Polydipsia & 0.869 & 0.873 & 0.815–0.931 & 0.861 & 0.885 & 0.905 \\
+Logistic regression & 0.873 & 0.849 & 0.792–0.907 & 0.912 & 0.787 & 0.952 \\
+Decision tree & 0.880 & 0.877 & 0.807–0.947 & 0.884 & 0.870 & 0.877 \\
+Random forest & 0.928 & 0.914 & 0.864–0.964 & 0.950 & 0.878 & 0.976 \\
+KNN & 0.906 & 0.917 & 0.880–0.955 & 0.886 & 0.949 & 0.941 \\
+SVM (RBF) & 0.908 & 0.893 & 0.849–0.936 & 0.935 & 0.851 & 0.969 \\
+Neural network & 0.877 & 0.856 & 0.784–0.929 & 0.911 & 0.802 & 0.959 \\
+XGBoost & 0.906 & 0.894 & 0.836–0.952 & 0.927 & 0.861 & 0.961 \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Table 2 gives the leakage-aware results. The best balanced accuracy is 0.917 (KNN); Random Forest reaches 0.914 and an accuracy of 0.928, against 0.981 under row-level cross-validation on all 520 records. The two-symptom rule reaches 0.873. Random Forest is better than logistic regression by 0.065 (p = 0.027, Holm-adjusted), but its advantage over the rule (0.041, p = 0.277) and over XGBoost (0.020, p = 0.542) is not significant. Grouped cross-validation on all 520 records gives results close to those on unique records (Fig. 3), so the conclusions do not depend on deleting records.
+
+
+\begin{table}[t]
+\centering
+\small
+\caption{Balanced accuracy (mean over 50 folds) of four models under three evaluation protocols.}
+\label{tab:protocols}
+\begin{tabular}{lrrr}
+\toprule
+Model & Row-level, 520 & Grouped, 520 & Unique, 251 \\
+\midrule
+Random forest & 0.980 & 0.924 & 0.914 \\
+XGBoost & 0.975 & 0.901 & 0.894 \\
+Logistic regression & 0.920 & 0.872 & 0.849 \\
+Rule: Polyuria or Polydipsia & 0.872 & 0.872 & 0.873 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig3-protocols.pdf}
+\caption{Balanced accuracy (mean and corrected 95\% interval) under row-level CV on all records, CV grouped by identical profile, and CV on unique records.}
+\label{fig:protocols}
+\end{figure}
+
+Polyuria and Polydipsia are the most important features (permutation importance 0.198 and 0.180; Fig. 4), in line with the SHAP analysis of the base study. Gender ranks third, which reflects the composition of this hospital’s sample rather than a clinical relationship.
+
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig4-importance.pdf}
+\caption{Permutation importance of the eight most important features for Random Forest on held-out folds of the unique records.}
+\label{fig:importance}
+\end{figure}
+
+\section{Discussion}
+
+The base study’s numbers are reproducible, and its main qualitative finding — that Polyuria and Polydipsia carry most of the signal — holds. What does not hold is the precision of ``99\%'': it comes from a single split in which most test records have been seen in training, and other numbers in the study also benefit from choices made on the test set (k for KNN, the best of three neural-network runs). On unique records the best models reach a balanced accuracy of 0.914–0.917, and a rule a clinician could apply without a computer is close behind (0.873).
+
+
+\textbf{Limitations.} All data come from one hospital’s questionnaire, so none of these numbers says how a model would perform elsewhere; external validation is needed. We cannot tell whether duplicate records are repeat visits or different patients with the same answers; the grouped analysis gives the same conclusion under either view. Where the base study omits details we used defaults, which may explain the XGBoost difference. We did not tune the base study’s own models beyond its description.
+
+
+\textbf{Recommendations.} Studies using this dataset should report the number of unique records, evaluate with repeated (grouped or de-duplicated) cross-validation, tune only inside training folds, report intervals, and include a simple rule as a baseline~\cite{collins2024,pineau2021}.
+
+
+\section{Conclusion}
+
+A reported accuracy of 99\% for early-stage diabetes prediction on the Sylhet dataset is reproducible with the original protocol but owes much to duplicated records shared between training and test data. Evaluated on unique records, Random Forest reaches a balanced accuracy of 0.914, not significantly better than a two-symptom rule. Numbers from this dataset should be read, and reported, with that in mind.
+
+
+\section{Reproducibility statement}
+
+One script (\texttt{experiment.py}) downloads nothing, reads the UCI file, and writes every number in this paper to \texttt{results.json}; a second script draws the figures. Software: Python 3.9.6, scikit-learn 1.6.1, XGBoost 2.1.4, numpy 2.0.2, pandas 2.3.3, SciPy 1.13.1. The full run takes about 6 minutes on a laptop CPU.
+
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+\end{document}

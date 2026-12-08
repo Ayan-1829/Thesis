@@ -1104,6 +1104,121 @@ body.deck-page .slide .idea p{font-size:var(--pj-sm)!important;line-height:1.45}
 .dl-list a{display:block;padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;background:var(--sheet)}
 .dl-list b{display:block;font:700 15px var(--f-head)}
 .dl-list span{font-size:13.5px;color:var(--ink-2)}
+/* ---- worked thesis (real replication study), its paper and the publication formats ---- */
+.wt-stage>p,.wt-stage li{text-align:left;hyphens:auto}
+.wt-step{margin:14px 0 18px}
+.wt-step>h3{font:700 19px var(--f-head);margin:18px 0 8px}
+.wt-box{border:1px solid var(--line);border-radius:4px;padding:12px 16px;margin:12px 0 16px;background:var(--sheet)}
+.wt-box>h4{font:700 15px var(--f-head);margin:0 0 6px}
+.wt-box.prob{background:color-mix(in srgb,#d97706 9%,var(--sheet));border-color:color-mix(in srgb,#d97706 45%,var(--line))}
+.wt-box.sup{background:var(--ac-soft)}
+.wt-box p:last-child,.wt-box ul:last-child{margin-bottom:0}
+.wt-box ul{margin:6px 0 0 18px}
+pre.wt-out{margin:8px 0 14px;padding:10px 14px;background:var(--code-bg);border:1px solid var(--line);border-radius:4px;overflow-x:auto;font:500 13.5px/1.5 var(--f-mono);color:var(--ink);white-space:pre}
+.wt-fig{margin:14px 0 18px;text-align:center}
+.wt-fig img{max-width:100%;width:560px;background:#fff;border:1px solid var(--line);border-radius:4px;padding:8px}
+.wt-fig figcaption{font-size:14.5px;color:var(--ink-2);margin-top:6px;text-align:left}
+.wt-quote{border-left:3px solid var(--line);padding:2px 0 2px 14px;margin:10px 0 14px;color:var(--ink-2);font-style:italic}
+.wt-nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 20px}
+table.ptab{border-collapse:collapse;margin:8px 0 6px;font:500 14px/1.4 var(--f-body);font-variant-numeric:tabular-nums}
+table.ptab caption{caption-side:top;text-align:left;font-size:14px;color:var(--ink-2);padding-bottom:6px}
+table.ptab th,table.ptab td{padding:4px 10px;text-align:right;white-space:nowrap}
+table.ptab th:first-child,table.ptab td:first-child{text-align:left}
+table.ptab thead th{border-top:1.5px solid var(--ink);border-bottom:1px solid var(--ink);font-weight:650}
+table.ptab tbody tr:last-child td{border-bottom:1.5px solid var(--ink)}
+table.ptab td.best{font-weight:700}
+table.ptab tr.sep td{border-top:1px solid var(--line)}
+/* the paper page: read like a manuscript */
+.paper{max-width:820px;margin:0 auto;background:#fff;color:#111;border:1px solid var(--line);border-radius:4px;padding:clamp(20px,5vw,64px);font:400 17px/1.55 'Times New Roman',Times,Georgia,serif}
+.paper h1{font:700 27px/1.25 'Times New Roman',Times,Georgia,serif;text-align:center;margin:0 0 12px;color:#111}
+.paper .p-auth{text-align:center;margin:0 0 4px}
+.paper .p-aff{text-align:center;font-size:15px;font-style:italic;margin:0 0 18px;color:#333}
+.paper .p-abs{margin:0 0 10px;text-align:justify}
+.paper .p-kw{font-size:15.5px;margin:0 0 20px}
+.paper h2{font:700 19px 'Times New Roman',Times,Georgia,serif;margin:26px 0 8px;color:#111}
+.paper h3{font:italic 600 17.5px 'Times New Roman',Times,Georgia,serif;margin:16px 0 6px;color:#111}
+.paper p{text-align:justify;hyphens:auto;margin:0 0 10px}
+.paper ol.p-refs{font-size:15px;padding-left:28px}
+.paper ol.p-refs li{margin-bottom:5px;text-align:left}
+.paper table.ptab{color:#111;margin-left:auto;margin-right:auto}
+.paper table.ptab thead th{border-color:#111}.paper table.ptab tbody tr:last-child td{border-color:#111}
+.paper table.ptab caption,.paper .wt-fig figcaption{color:#333}
+.paper .wt-fig img{border:0;padding:0}
+.paper a{color:#1a3e8c}
+.paper code{font-size:14.5px}
+.paper-note{max-width:820px;margin:0 auto 18px}
+@media print{.paper{border:0;padding:0;max-width:none}.paper-note,.wt-nav{display:none}}
+/* publication formats: one tab per venue, the first page drawn at its real size */
+.vtabs{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 14px}
+.vtabs button{font:600 14px var(--f-head);padding:6px 12px;border:1px solid var(--line);border-radius:4px;background:var(--sheet);color:var(--ink);cursor:pointer}
+.vtabs button[aria-selected="true"]{background:var(--ac);border-color:var(--ac);color:#fff}
+.vpanel[hidden]{display:none}
+.vfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:10px 18px;margin:8px 0 16px}
+.vfacts div{border-top:1px solid var(--line);padding-top:6px}
+.vfacts b{display:block;font:700 14px var(--f-head);color:var(--ac-ink);margin-bottom:2px}
+.vfacts p{margin:0;font-size:15px;text-align:left}
+.sheet-wrap{overflow-x:auto;padding:6px 0 18px}
+.sheet{position:relative;margin:0 auto;background:#fff;color:#000;box-shadow:0 2px 14px rgba(0,0,0,.18);font-family:'Times New Roman',Times,serif;overflow:hidden;display:flex;flex-direction:column}
+.sheet *{color:#000!important}.sheet a{text-decoration:none}
+.sheet .pflow{flex:1;min-height:0;display:block;overflow:hidden}
+.sheet li{border:0!important;box-shadow:none!important;background:none!important}
+.sheet code{background:none!important;border:0!important;padding:0!important;font:inherit;font-family:'Courier New',Courier,monospace}
+.sheet .twocol{column-fill:auto}
+.sheet h3{font-size:inherit;margin:8px 0 3px}
+.sheet.letter{width:816px;height:1056px}.sheet.a4{width:794px;height:1123px}
+.sheet .fade{position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(rgba(255,255,255,0),#fff)}
+.sheet p{margin:0;text-align:justify;hyphens:auto}
+.sheet .twocol{column-count:2;column-gap:24px}
+.sheet .sc{font-variant:small-caps}
+.sheet img{width:100%;display:block}
+.sheet table{border-collapse:collapse;margin:6px auto;font-size:inherit}
+.sheet th,.sheet td{padding:1px 6px;text-align:right}.sheet th:first-child,.sheet td:first-child{text-align:left}
+.sheet thead th{border-top:1px solid #000;border-bottom:.6px solid #000}.sheet tbody tr:last-child td{border-bottom:1px solid #000}
+/* IEEE: 0.75in side margins, 10 pt Times, two columns */
+.v-ieee{padding:72px 58px 0;font-size:13.3px;line-height:1.16}
+.v-ieee h1{font-size:32px;font-weight:400;text-align:center;line-height:1.1;margin:0 0 14px}
+.v-ieee .au{display:flex;justify-content:center;gap:40px;text-align:center;font-size:13.3px;margin-bottom:18px}
+.v-ieee .au i{display:block}
+.v-ieee .abs{font-weight:700;font-size:12px}.v-ieee .abs i{font-style:italic}
+.v-ieee h2{font-size:13.3px;font-weight:400;text-align:center;margin:10px 0 5px;font-variant:small-caps}
+.v-ieee p+p{text-indent:1.2em}
+.v-ieee h3{font-style:italic;font-weight:400}
+/* ACM sigconf: Libertine, sans title, ACM reference box */
+.v-acm{padding:76px 66px 0;font-family:'Linux Libertine O','Linux Libertine','Libertinus Serif',Georgia,serif;font-size:12.6px;line-height:1.2}
+.v-acm h1{font:700 24px/1.15 'Linux Biolinum O','Libertinus Sans',Helvetica,Arial,sans-serif;margin:0 0 14px}
+.v-acm .au{display:grid;grid-template-columns:1fr 1fr;gap:6px 30px;margin-bottom:16px;text-align:center}
+.v-acm .au b{display:block;font-weight:400;font-size:14px}
+.v-acm h2{font:700 12.6px 'Linux Biolinum O','Libertinus Sans',Helvetica,Arial,sans-serif;text-transform:uppercase;letter-spacing:.02em;margin:10px 0 4px}
+.v-acm .ccs{font-size:11.5px;margin-top:6px}
+.v-acm .ref{font-size:10.6px;margin-top:8px}
+.v-acm h3{font:700 12.6px 'Linux Biolinum O','Libertinus Sans',Helvetica,Arial,sans-serif}
+.v-acm .rights{font-size:9.5px;border-top:.6px solid #000;margin-top:10px;padding-top:4px;break-inside:avoid}
+/* Springer LNCS: A4, 12.2 x 19.3 cm text block */
+.v-lncs{padding:122px 167px 0;font-size:13.3px;line-height:1.2}
+.v-lncs h1{font-size:18.6px;font-weight:700;text-align:center;margin:0 0 14px;line-height:1.2}
+.v-lncs .au{text-align:center;margin-bottom:6px}.v-lncs .inst{text-align:center;font-size:12px;margin-bottom:18px}
+.v-lncs .abs{font-size:12px;margin:0 30px 8px}.v-lncs .kw{font-size:12px;margin:0 30px 20px}
+.v-lncs h2{font-size:16px;font-weight:700;margin:14px 0 6px}
+.v-lncs p+p{text-indent:1.3em}
+.v-lncs h3{font-weight:700}
+/* Elsevier preprint: 12 pt single column */
+.v-els{padding:96px 96px 0;font-size:16px;line-height:1.35}
+.v-els h1{font-size:23px;font-weight:400;text-align:center;margin:0 0 14px}
+.v-els .au{text-align:center;margin-bottom:4px}.v-els .aff{text-align:center;font-size:13.5px;font-style:italic;margin-bottom:16px}
+.v-els .box{border-top:.8px solid #000;border-bottom:.8px solid #000;padding:8px 0;margin-bottom:12px}
+.v-els .box b{display:block;margin-bottom:4px}
+.v-els .hl{font-size:14.5px;margin:0 0 12px 22px;padding:0}
+.v-els h2{font-size:16px;font-weight:700;margin:14px 0 6px}
+.v-els h3{font-style:italic;font-weight:400}
+/* NeurIPS: letter, 5.5in text width, title between rules */
+.v-neurips{padding:96px 144px 0;font-size:13.3px;line-height:1.2}
+.v-neurips .rule{border-top:4px solid #000;margin-bottom:12px}.v-neurips .rule2{border-top:1px solid #000;margin:12px 0 18px}
+.v-neurips h1{font-size:22.6px;font-weight:700;text-align:center;margin:0}
+.v-neurips .au{text-align:center;margin-bottom:22px}
+.v-neurips .abt{text-align:center;font-weight:700;font-size:16px;margin-bottom:6px}
+.v-neurips .abs{margin:0 48px 16px}
+.v-neurips h2{font-size:16px;font-weight:700;margin:14px 0 6px}
+.v-neurips h3{font-size:13.3px;font-weight:700}
 @media print{.site-header,.site-foot,.devcard,.toolbar-links,.chstrip{display:none!important}.refsec,.wt-stage{break-inside:avoid}}
 
 /* ===== Phones: code and its output / preview stack top-to-bottom =====
@@ -1217,6 +1332,7 @@ table.litm textarea{border-radius:4px}
 .gl-letters a{border-radius:4px}
 .wt-grid>div{border-radius:4px}
 .dl-list a{border-radius:4px}
+.wt-quote{border:1px solid var(--line);border-left:1px solid var(--line)}
 /* -- by hand -- */
 /* headings: no coloured bar beside slide titles and section titles; a hairline under section titles */
 .slide h2::before,.sec>h2::before{display:none}
