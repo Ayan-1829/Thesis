@@ -493,7 +493,10 @@ I18N_BN_ADD({
 "verify the paper exists and says that": "paper-টি আছে এবং সেটি তা বলে কিনা যাচাই করা",
 "ignore all AI": "সব AI উপেক্ষা করা",
 "cite the chatbot": "chatbot-কে উদ্ধৃত করা",
-"AI tools can invent references; always verify.": "AI tool reference বানিয়ে দিতে পারে; সবসময় যাচাই করুন।"
+"AI tools can invent references; always verify.": "AI tool reference বানিয়ে দিতে পারে; সবসময় যাচাই করুন।",
+"Include: results on the UCI early-stage diabetes data, or methods for leakage-free evaluation; peer-reviewed or a detailed preprint; English.": "অন্তর্ভুক্ত: UCI early-stage diabetes data-র ফলাফল, বা leakage-মুক্ত মূল্যায়নের পদ্ধতি; peer-reviewed বা বিস্তারিত preprint; ইংরেজি।",
+"Exclude: blog posts and notebooks (read for ideas, not cited), papers without an evaluation protocol.": "বাদ: blog post ও notebook (ধারণার জন্য পড়া, উদ্ধৃত নয়), মূল্যায়ন protocol ছাড়া paper।",
+"Keep the counts at each step: found → after removing duplicates → after titles and abstracts → read in full → included.": "প্রতিটি ধাপের সংখ্যা রাখুন: পাওয়া গেছে → duplicate বাদে → শিরোনাম ও abstract দেখার পর → পুরোটা পড়া → অন্তর্ভুক্ত।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

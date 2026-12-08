@@ -556,7 +556,9 @@ I18N_BN_ADD({
 "Plan how you will answer: data, method, baselines, metrics (chapter 7).": "কীভাবে উত্তর দেবেন তার পরিকল্পনা করুন: data, পদ্ধতি, baseline, metric (অধ্যায় 7)।",
 "Collect the evidence carefully and reproducibly (chapter 8).": "যত্ন সহকারে ও পুনরুৎপাদনযোগ্যভাবে প্রমাণ সংগ্রহ করুন (অধ্যায় 8)।",
 "Decide what the evidence shows and how sure you are: statistics, ablation, errors.": "প্রমাণ কী দেখায় এবং আপনি কতটা নিশ্চিত তা ঠিক করুন: পরিসংখ্যান, ablation, ভুল।",
-"Explain it so others can check and build on it (chapters 10–11). New questions start the next loop.": "এমনভাবে ব্যাখ্যা করুন যাতে অন্যরা যাচাই করে এর ওপর কাজ করতে পারে (অধ্যায় 10–11)। নতুন প্রশ্ন পরের চক্র শুরু করে।"
+"Explain it so others can check and build on it (chapters 10–11). New questions start the next loop.": "এমনভাবে ব্যাখ্যা করুন যাতে অন্যরা যাচাই করে এর ওপর কাজ করতে পারে (অধ্যায় 10–11)। নতুন প্রশ্ন পরের চক্র শুরু করে।",
+"Areas: (1) machine learning for health — a relative was diagnosed with diabetes late; (2) Bangla NLP — I see how badly tools handle Bangla; (3) checking published results — I am curious why so many papers report 99%.": "ক্ষেত্র: (১) স্বাস্থ্যের জন্য machine learning — এক আত্মীয়ের ডায়াবেটিস দেরিতে ধরা পড়েছিল; (২) বাংলা NLP — দেখি tool-গুলো বাংলা কতটা খারাপভাবে সামলায়; (৩) প্রকাশিত ফল যাচাই — এত paper কেন 99% দেখায় তা নিয়ে কৌতূহল।",
+"Questions: Is a replication acceptable as a thesis? When is the proposal defence? Is a paper expected?": "প্রশ্ন: replication কি থিসিস হিসেবে গ্রহণযোগ্য? Proposal defence কবে? একটি paper কি প্রত্যাশিত?"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

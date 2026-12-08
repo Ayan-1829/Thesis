@@ -495,7 +495,13 @@ I18N_BN_ADD({
 "They are ordinal data.": "এগুলো ordinal data।",
 "Numbers first, then interviews to explain them, is…": "আগে সংখ্যা, তারপর সেগুলো ব্যাখ্যায় interview হলো…",
 "a pilot": "একটি pilot",
-"The qualitative strand explains the quantitative results.": "Qualitative ধারা quantitative ফলাফল ব্যাখ্যা করে।"
+"The qualitative strand explains the quantitative results.": "Qualitative ধারা quantitative ফলাফল ব্যাখ্যা করে।",
+"RQ: Why do students rarely post in the LMS forum?": "RQ: শিক্ষার্থীরা কেন LMS forum-এ খুব কম post করে?",
+"Method: semi-structured interviews (explanatory sequential, after LMS log analysis).": "Method: semi-structured interview (LMS log বিশ্লেষণের পর, explanatory sequential)।",
+"Participants: 12–15 students, chosen to include regular posters, readers only and non-users, across years.": "অংশগ্রহণকারী: ১২–১৫ জন শিক্ষার্থী, নিয়মিত poster, শুধু পাঠক ও অ-ব্যবহারকারী মিলিয়ে, বিভিন্ন বর্ষ থেকে।",
+"Main questions: “Tell me about the last time you had a question about a course.” “How do you decide where to ask it?” “What happened the last time you read or posted on the forum?”": "প্রধান প্রশ্ন: “শেষবার কোনো কোর্স নিয়ে আপনার প্রশ্ন ছিল, সে সম্পর্কে বলুন।” “কোথায় জিজ্ঞেস করবেন তা কীভাবে ঠিক করেন?” “শেষবার forum পড়ার বা post করার সময় কী হয়েছিল?”",
+"Analysis: thematic analysis in Taguette; a second coder on 3 transcripts.": "বিশ্লেষণ: Taguette-এ thematic analysis; ৩টি transcript-এ দ্বিতীয় coder।",
+"Ethics: consent form and anonymised transcripts.": "Ethics: consent form ও anonymised transcript।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

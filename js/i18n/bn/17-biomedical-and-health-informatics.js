@@ -483,7 +483,9 @@ I18N_BN_ADD({
 "Health across whole populations, and through everyday technology.": "পুরো জনগোষ্ঠীর স্বাস্থ্য, এবং দৈনন্দিন প্রযুক্তির মাধ্যমে স্বাস্থ্য।",
 "Model and forecast how diseases spread (SIR models, time series). Example thesis: do rainfall and temperature improve dengue case forecasts for Dhaka?": "রোগ কীভাবে ছড়ায় তার model তৈরি ও পূর্বাভাস (SIR model, time series)। উদাহরণ থিসিস: বৃষ্টিপাত ও তাপমাত্রা কি ঢাকার ডেঙ্গু রোগীর সংখ্যার পূর্বাভাস উন্নত করে?",
 "Health apps, SMS reminders and telemedicine. Example thesis: do SMS reminders improve child-vaccination follow-up in a rural area?": "স্বাস্থ্য app, SMS reminder ও telemedicine। উদাহরণ থিসিস: SMS reminder কি একটি গ্রামীণ এলাকায় শিশুদের টিকার follow-up উন্নত করে?",
-"Data standards (HL7 FHIR), national systems such as DHIS2, and data quality. Example thesis: how complete and consistent is district-level health reporting data?": "Data standard (HL7 FHIR), DHIS2-এর মতো জাতীয় system, এবং data-র মান। উদাহরণ থিসিস: জেলা-পর্যায়ের স্বাস্থ্য-প্রতিবেদনের data কতটা সম্পূর্ণ ও সামঞ্জস্যপূর্ণ?"
+"Data standards (HL7 FHIR), national systems such as DHIS2, and data quality. Example thesis: how complete and consistent is district-level health reporting data?": "Data standard (HL7 FHIR), DHIS2-এর মতো জাতীয় system, এবং data-র মান। উদাহরণ থিসিস: জেলা-পর্যায়ের স্বাস্থ্য-প্রতিবেদনের data কতটা সম্পূর্ণ ও সামঞ্জস্যপূর্ণ?",
+"<b>Biomedical and health informatics</b> applies computing to medicine and biology: analysing medical images and signals, predicting disease risk from records, processing clinical text, analysing genes and proteins, and building digital-health tools.": "<b>Biomedical ও health informatics</b> চিকিৎসা ও জীববিজ্ঞানে computing প্রয়োগ করে: চিকিৎসা ছবি ও signal বিশ্লেষণ, record থেকে রোগের ঝুঁকি অনুমান, clinical লেখা প্রক্রিয়াকরণ, gene ও protein বিশ্লেষণ, এবং digital-health tool তৈরি।",
+"Errors can harm patients, so evaluation and ethics matter even more than in other fields.": "ভুল রোগীর ক্ষতি করতে পারে, তাই মূল্যায়ন ও নৈতিকতা অন্য ক্ষেত্রের চেয়েও বেশি গুরুত্বপূর্ণ।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

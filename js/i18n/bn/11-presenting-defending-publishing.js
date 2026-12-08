@@ -477,7 +477,9 @@ I18N_BN_ADD({
 "Usually 2–4 experts review the paper.": "সাধারণত 2–4 জন বিশেষজ্ঞ paper-টি review করেন।",
 "Accept, minor revision, major revision or reject.": "গ্রহণ, ছোট সংশোধন, বড় সংশোধন বা প্রত্যাখ্যান।",
 "Prepare the camera-ready version.": "Camera-ready version প্রস্তুত করুন।",
-"Address every comment; write a point-by-point response.": "প্রতিটি মন্তব্য সম্বোধন করুন; বিষয় ধরে ধরে উত্তর লিখুন।"
+"Address every comment; write a point-by-point response.": "প্রতিটি মন্তব্য সম্বোধন করুন; বিষয় ধরে ধরে উত্তর লিখুন।",
+"Slides: title; the 99% claim; the question; data and duplicates; reproduction; where the accuracy comes from; leakage-aware results; the simple rule; limitations; recommendations.": "Slide: শিরোনাম; 99% দাবি; প্রশ্ন; data ও duplicate; পুনরুৎপাদন; accuracy কোথা থেকে আসে; leakage-সচেতন ফলাফল; সরল নিয়ম; সীমাবদ্ধতা; সুপারিশ।",
+"Feared questions: So the original paper is wrong? Why remove duplicates? Is RF better than the rule? Why not SHAP? What would you do next?": "যে প্রশ্নগুলোর ভয়: তাহলে কি মূল paper ভুল? Duplicate কেন বাদ দিলেন? RF কি নিয়মের চেয়ে ভালো? SHAP কেন নয়? এরপর কী করবেন?"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

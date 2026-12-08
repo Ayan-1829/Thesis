@@ -462,7 +462,11 @@ I18N_BN_ADD({
 "at the defence": "defence-এ",
 "never": "কখনো নয়",
 "by the examiner": "পরীক্ষকের দ্বারা",
-"Clear roles prevent most conflicts.": "স্পষ্ট ভূমিকা বেশিরভাগ বিরোধ ঠেকায়।"
+"Clear roles prevent most conflicts.": "স্পষ্ট ভূমিকা বেশিরভাগ বিরোধ ঠেকায়।",
+"Deadlines: proposal defence 15 Feb, progress 10 May, submission 20 Aug, defence early Sep.": "Deadline: proposal defence ১৫ ফেব্রুয়ারি, progress ১০ মে, জমা ২০ আগস্ট, defence সেপ্টেম্বরের শুরুতে।",
+"Minimum thesis: BanglaBERT with and without continued pre-training on the 5,000-comment dataset, with one ablation and error analysis.": "ন্যূনতম থিসিস: ৫,০০০-মন্তব্যের dataset-এ continued pre-training-সহ ও ছাড়া BanglaBERT, একটি ablation ও error analysis-সহ।",
+"Backwards plan: writing from 1 Jul (with a 2-week buffer), experiments done by 30 Jun, data and baselines by 15 Apr.": "পেছন থেকে পরিকল্পনা: ১ জুলাই থেকে লেখা (২ সপ্তাহের buffer-সহ), ৩০ জুনের মধ্যে experiment শেষ, ১৫ এপ্রিলের মধ্যে data ও baseline।",
+"Next three weeks: finish labelling guide; label 500 comments with a second annotator; run the TF-IDF baseline end to end.": "পরের তিন সপ্তাহ: labelling guide শেষ করা; দ্বিতীয় annotator-সহ ৫০০টি মন্তব্য label করা; TF-IDF baseline শুরু থেকে শেষ পর্যন্ত চালানো।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

@@ -472,7 +472,10 @@ I18N_BN_ADD({
 "Follow references backward and “Cited by” forward from the best papers.": "সেরা paper থেকে reference পিছনে ও “Cited by” সামনে অনুসরণ করুন।",
 "A strong, recent paper close to your question.": "আপনার প্রশ্নের কাছাকাছি একটি শক্তিশালী, সাম্প্রতিক paper।",
 "Found in the seed’s reference list (backward snowballing).": "Seed-এর reference তালিকায় পাওয়া (পিছনের snowballing)।",
-"Found with “Cited by” in Google Scholar or Semantic Scholar (forward snowballing).": "Google Scholar বা Semantic Scholar-এ “Cited by” দিয়ে পাওয়া (সামনের snowballing)।"
+"Found with “Cited by” in Google Scholar or Semantic Scholar (forward snowballing).": "Google Scholar বা Semantic Scholar-এ “Cited by” দিয়ে পাওয়া (সামনের snowballing)।",
+"Week 2 · Google Scholar · “early stage diabetes risk prediction” Sylhet (“random forest” OR XGBoost) · 2019–2026 · first 100 results screened · 9 kept.": "সপ্তাহ 2 · Google Scholar · “early stage diabetes risk prediction” Sylhet (“random forest” OR XGBoost) · 2019–2026 · প্রথম 100টি ফল যাচাই · 9টি রাখা হলো।",
+"Week 2 · Google Scholar · (“data leakage” OR “duplicate records”) “machine learning” (evaluation OR reproducibility) · 6 kept.": "সপ্তাহ 2 · Google Scholar · (“data leakage” OR “duplicate records”) “machine learning” (evaluation OR reproducibility) · 6টি রাখা হলো।",
+"Snowballing from Kapoor and Narayanan (2023): 3 more.": "Kapoor ও Narayanan (2023) থেকে snowballing: আরও 3টি।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

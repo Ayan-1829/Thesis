@@ -464,7 +464,10 @@ I18N_BN_ADD({
 "Mark quotes so they are never mistaken for your words.": "উদ্ধৃতি চিহ্নিত করুন যাতে কখনো আপনার নিজের লেখা বলে ভুল না হয়।",
 "A quick scan of the whole paper.": "পুরো paper-এর দ্রুত স্ক্যান।",
 "Understand the content, not every detail.": "বিষয়বস্তু বুঝুন, প্রতিটি খুঁটিনাটি নয়।",
-"Only for the few papers your thesis builds on.": "শুধু সেই কয়েকটি paper-এর জন্য যার ওপর আপনার থিসিস দাঁড়িয়ে।"
+"Only for the few papers your thesis builds on.": "শুধু সেই কয়েকটি paper-এর জন্য যার ওপর আপনার থিসিস দাঁড়িয়ে।",
+"Islam et al. (2020): dataset paper; NB, LR, RF with 10-fold CV and a percentage split; RF best; no duplicate check.": "Islam et al. (2020): dataset paper; 10-fold CV ও percentage split-সহ NB, LR, RF; RF সেরা; duplicate যাচাই নেই।",
+"Vakil et al. (2021): six models, one 312/208 split, SHAP; RF 0.99; no CV, no intervals.": "Vakil et al. (2021): ছয়টি model, একটি 312/208 split, SHAP; RF 0.99; CV নেই, interval নেই।",
+"Marin-Rodriguez et al. (2026, preprint): 12 models, row-level vs grouped CV; row-level CV overstates performance; does not replicate any one paper.": "Marin-Rodriguez et al. (2026, preprint): 12টি model, row-level বনাম grouped CV; row-level CV কর্মক্ষমতা বাড়িয়ে দেখায়; কোনো নির্দিষ্ট paper replicate করে না।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

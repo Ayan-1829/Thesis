@@ -457,7 +457,9 @@ I18N_BN_ADD({
 "Sections that group and compare the work.": "কাজগুলো দলবদ্ধ ও তুলনা করা অনুচ্ছেদ।",
 "The few papers nearest to your thesis, compared in a table.": "আপনার থিসিসের সবচেয়ে কাছের কয়েকটি paper, একটি table-এ তুলনা করা।",
 "What has not been done, and why it matters.": "কী করা হয়নি, এবং কেন তা গুরুত্বপূর্ণ।",
-"How your thesis fills the gap.": "আপনার থিসিস কীভাবে ফাঁকটি পূরণ করে।"
+"How your thesis fills the gap.": "আপনার থিসিস কীভাবে ফাঁকটি পূরণ করে।",
+"Themes: (1) results reported on the Sylhet dataset; (2) data leakage and duplicates in ML evaluation; (3) tuning and statistics for small datasets.": "থিম: (১) Sylhet dataset-এ প্রকাশিত ফলাফল; (২) ML মূল্যায়নে data leakage ও duplicate; (৩) ছোট dataset-এর জন্য tuning ও পরিসংখ্যান।",
+"Gap: a dataset-wide audit shows row-level CV overstates performance, but no study re-runs one published protocol to show which of its choices produce its numbers, or compares its models with a simple symptom rule.": "Gap: পুরো dataset-এর একটি audit দেখায় যে row-level CV কর্মক্ষমতা বাড়িয়ে দেখায়, কিন্তু কোনো গবেষণা একটি প্রকাশিত protocol আবার চালিয়ে দেখায়নি তার কোন সিদ্ধান্তগুলো তার সংখ্যা তৈরি করে, বা তার model-গুলোকে একটি সরল উপসর্গ-নিয়মের সঙ্গে তুলনা করেনি।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

@@ -510,7 +510,11 @@ I18N_BN_ADD({
 "It shows what each part contributes.": "এটি দেখায় প্রতিটি অংশ কী অবদান রাখে।",
 "The model learns from this part.": "Model এই অংশ থেকে শেখে।",
 "For tuning and choosing models.": "Tuning ও model বাছাইয়ের জন্য।",
-"Used once, at the end.": "একবার, শেষে ব্যবহৃত।"
+"Used once, at the end.": "একবার, শেষে ব্যবহৃত।",
+"Paper protocol, 100 splits: RF 0.973 ± 0.012 (reported 0.99).": "Paper-এর protocol, 100টি split: RF 0.973 ± 0.012 (প্রকাশিত 0.99)।",
+"Test records with a copy in training: 62%; RF on unseen records 0.928.": "Training-এ কপি আছে এমন test record: 62%; না-দেখা record-এ RF 0.928।",
+"Unique records, balanced accuracy: RF 0.914 ± 0.048, LR 0.849 ± 0.055, rule 0.873 ± 0.056.": "অনন্য record-এ balanced accuracy: RF 0.914 ± 0.048, LR 0.849 ± 0.055, নিয়ম 0.873 ± 0.056।",
+"RF vs rule not significant after Holm.": "Holm-এর পর RF বনাম নিয়ম পার্থক্য significant নয়।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

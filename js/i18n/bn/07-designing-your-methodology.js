@@ -497,7 +497,14 @@ I18N_BN_ADD({
 "Cleaning and transforms — the same for every method.": "পরিষ্কার ও রূপান্তর — প্রতিটি পদ্ধতির জন্য একই।",
 "What is new, described fully.": "কী নতুন, পূর্ণভাবে বর্ণিত।",
 "Metrics, several runs, statistics, ablation, error analysis.": "Metric, একাধিক run, পরিসংখ্যান, ablation, error analysis।",
-"Trivial, classic, state-of-the-art and ablations — tuned equally.": "তুচ্ছ, ক্লাসিক, state-of-the-art ও ablation — সমানভাবে tune করা।"
+"Trivial, classic, state-of-the-art and ablations — tuned equally.": "তুচ্ছ, ক্লাসিক, state-of-the-art ও ablation — সমানভাবে tune করা।",
+"Replication + re-evaluation.": "Replication + পুনর্মূল্যায়ন।",
+"Part A: the paper’s 312/208 split, repeated with 100 seeds.": "Part A: paper-এর 312/208 split, 100টি seed দিয়ে পুনরাবৃত্তি।",
+"Part B: 251 unique records, stratified 5-fold CV × 10, nested tuning.": "Part B: 251টি অনন্য record, stratified 5-fold CV × 10, nested tuning।",
+"Baselines: majority class, rule “Polyuria or Polydipsia”.": "Baseline: majority class, নিয়ম “Polyuria or Polydipsia”।",
+"Primary metric: balanced accuracy (69/31 classes).": "প্রধান metric: balanced accuracy (69/31 শ্রেণি)।",
+"Corrected resampled t-test with Holm adjustment.": "Holm সমন্বয়সহ corrected resampled t-test।",
+"Threats: one hospital, questionnaire labels, unstated details in the base paper.": "ঝুঁকি: একটি হাসপাতাল, প্রশ্নপত্রভিত্তিক label, মূল paper-এ অনুল্লিখিত খুঁটিনাটি।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

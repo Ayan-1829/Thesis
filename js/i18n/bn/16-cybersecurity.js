@@ -498,7 +498,9 @@ I18N_BN_ADD({
 "Training and behaviour change. Example thesis: does a simulated phishing campaign with instant feedback lower click rates among staff?": "প্রশিক্ষণ ও আচরণ পরিবর্তন। উদাহরণ থিসিস: তাৎক্ষণিক feedback-সহ একটি simulated phishing campaign কি কর্মীদের click করার হার কমায়?",
 "Attacks on machine-learning models, and attacks that use them.": "Machine-learning model-এর ওপর আক্রমণ, এবং সেগুলো ব্যবহার করে আক্রমণ।",
 "Small input changes that fool a model, and defences against them. Example thesis: how robust is a malware classifier to changes that keep the program working?": "Input-এ ছোট পরিবর্তন যা model-কে ধোঁকা দেয়, এবং তার প্রতিরোধ। উদাহরণ থিসিস: program চালু রেখে করা পরিবর্তনের বিরুদ্ধে একটি malware classifier কতটা robust?",
-"Prompt injection, jailbreaks, and data leaking from models. Example thesis: how often do RAG chatbots obey instructions hidden in the web pages they retrieve?": "Prompt injection, jailbreak, এবং model থেকে data ফাঁস। উদাহরণ থিসিস: RAG chatbot তাদের আনা web page-এ লুকানো নির্দেশ কতবার মেনে চলে?"
+"Prompt injection, jailbreaks, and data leaking from models. Example thesis: how often do RAG chatbots obey instructions hidden in the web pages they retrieve?": "Prompt injection, jailbreak, এবং model থেকে data ফাঁস। উদাহরণ থিসিস: RAG chatbot তাদের আনা web page-এ লুকানো নির্দেশ কতবার মেনে চলে?",
+"<b>Cybersecurity</b> research studies how systems are attacked and how to defend them: finding vulnerabilities, detecting intrusions and malware, designing secure protocols and cryptography, protecting privacy, and understanding the human side of security.": "<b>Cybersecurity</b> গবেষণা অধ্যয়ন করে system কীভাবে আক্রান্ত হয় এবং কীভাবে রক্ষা করা যায়: দুর্বলতা খোঁজা, intrusion ও malware শনাক্ত করা, নিরাপদ protocol ও cryptography নকশা, গোপনীয়তা রক্ষা, এবং নিরাপত্তার মানবিক দিক বোঝা।",
+"It is <b>adversarial</b>: a defence is only as good as the strongest realistic attack against it.": "এটি <b>প্রতিপক্ষমূলক</b>: একটি প্রতিরক্ষা ততটাই ভালো যতটা তার বিরুদ্ধে সবচেয়ে শক্তিশালী বাস্তবসম্মত আক্রমণ।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

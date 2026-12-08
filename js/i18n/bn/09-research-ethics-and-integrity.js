@@ -472,7 +472,12 @@ I18N_BN_ADD({
 "impossible": "অসম্ভব",
 "reusing your own earlier text without citing it": "উদ্ধৃতি ছাড়া নিজের আগের লেখা পুনঃব্যবহার",
 "citing yourself": "নিজেকে উদ্ধৃত করা",
-"Cite your earlier work when you reuse it.": "নিজের আগের কাজ পুনঃব্যবহার করলে উদ্ধৃত করুন।"
+"Cite your earlier work when you reuse it.": "নিজের আগের কাজ পুনঃব্যবহার করলে উদ্ধৃত করুন।",
+"Public UCI dataset (CC BY 4.0), anonymised questionnaire answers with no identifiers; department asked whether review is needed.": "Public UCI dataset (CC BY 4.0), শনাক্তকারী তথ্যহীন বেনামি প্রশ্নপত্রের উত্তর; review লাগবে কি না বিভাগকে জিজ্ঞেস করা হয়েছে।",
+"Base paper quoted with attribution (CC BY 4.0).": "মূল paper সূত্র উল্লেখসহ উদ্ধৃত (CC BY 4.0)।",
+"Results described as evaluation findings, not diagnosis.": "ফলাফলকে মূল্যায়নের পর্যবেক্ষণ হিসেবে বর্ণনা, রোগনির্ণয় হিসেবে নয়।",
+"Original authors contacted before submission.": "জমা দেওয়ার আগে মূল লেখকদের সঙ্গে যোগাযোগ।",
+"AI use: language editing only, declared in the paper.": "AI ব্যবহার: শুধু ভাষা সম্পাদনা, paper-এ ঘোষিত।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

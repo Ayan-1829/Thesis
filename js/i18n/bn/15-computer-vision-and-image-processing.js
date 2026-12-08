@@ -492,7 +492,10 @@ I18N_BN_ADD({
 "Making vision models work in the real world.": "Vision model-কে বাস্তব জগতে কাজ করানো।",
 "Satellite and drone images of land use, crops and floods. Example thesis: can Sentinel-2 images measure river-bank erosion along the Jamuna year by year?": "ভূমি ব্যবহার, ফসল ও বন্যার satellite ও drone ছবি। উদাহরণ থিসিস: Sentinel-2 ছবি দিয়ে কি বছরে বছরে যমুনার পাড় ভাঙন মাপা যায়?",
 "Running vision on phones and small boards with quantised, compact models. Example thesis: what speed–accuracy trade-off do small YOLO and MobileNet models give on a Raspberry Pi?": "Quantised, ছোট model দিয়ে phone ও ছোট board-এ vision চালানো। উদাহরণ থিসিস: Raspberry Pi-তে ছোট YOLO ও MobileNet model গতি ও accuracy-র মধ্যে কী ভারসাম্য দেয়?",
-"Generating training images (GANs, diffusion), and detecting fake images and deepfakes. Example thesis: does a deepfake detector trained on one generator catch images from another?": "Training-এর জন্য ছবি তৈরি করা (GAN, diffusion), এবং ভুয়া ছবি ও deepfake শনাক্ত করা। উদাহরণ থিসিস: একটি generator-এ train করা deepfake detector কি অন্য generator-এর ছবিও ধরতে পারে?"
+"Generating training images (GANs, diffusion), and detecting fake images and deepfakes. Example thesis: does a deepfake detector trained on one generator catch images from another?": "Training-এর জন্য ছবি তৈরি করা (GAN, diffusion), এবং ভুয়া ছবি ও deepfake শনাক্ত করা। উদাহরণ থিসিস: একটি generator-এ train করা deepfake detector কি অন্য generator-এর ছবিও ধরতে পারে?",
+"<b>Image processing</b> transforms images: denoising, enhancement, compression, edge detection.": "<b>Image processing</b> ছবি রূপান্তর করে: noise দূর, উন্নয়ন, সংকোচন, edge detection।",
+"<b>Computer vision</b> extracts meaning: what is in the image, where, and what is happening in a video.": "<b>Computer vision</b> অর্থ বের করে: ছবিতে কী আছে, কোথায়, এবং একটি video-তে কী ঘটছে।",
+"Applications range from agriculture and medicine to traffic, document reading and robotics.": "প্রয়োগ কৃষি ও চিকিৎসা থেকে traffic, নথি পড়া ও robotics পর্যন্ত।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */

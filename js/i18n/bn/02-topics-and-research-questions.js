@@ -512,7 +512,11 @@ I18N_BN_ADD({
 "What is difficult or missing: models fail on code-mixed social-media comments.": "কী কঠিন বা অনুপস্থিত: code-mixed social-media মন্তব্যে model ব্যর্থ হয়।",
 "What exactly you will find out, with data, method, comparison and outcome.": "আপনি ঠিক কী জানবেন, data, পদ্ধতি, তুলনা ও ফলাফলসহ।",
 "A testable prediction (optional for exploratory or design studies).": "একটি পরীক্ষাযোগ্য পূর্বাভাস (অনুসন্ধানমূলক বা design গবেষণায় ঐচ্ছিক)।",
-"The concrete steps that answer the question.": "যে বাস্তব ধাপগুলো প্রশ্নের উত্তর দেয়।"
+"The concrete steps that answer the question.": "যে বাস্তব ধাপগুলো প্রশ্নের উত্তর দেয়।",
+"RQ: Can the 99% accuracy reported for Random Forest on the Sylhet early-stage diabetes dataset (Vakil et al., 2021) be reproduced with the paper’s own protocol, and how much of it survives when no record appears in both training and test data?": "RQ: Sylhet early-stage diabetes dataset-এ Random Forest-এর জন্য প্রকাশিত 99% accuracy (Vakil et al., 2021) কি paper-এর নিজস্ব protocol দিয়ে পুনরুৎপাদন করা যায়, এবং কোনো record একসঙ্গে training ও test data-তে না থাকলে তার কতটুকু টিকে থাকে?",
+"In scope: the paper’s six models plus simple baselines, the public UCI data (520 records).": "পরিধির মধ্যে: paper-এর ছয়টি model ও সরল baseline, UCI-র public data (520টি record)।",
+"Out of scope: new data collection, clinical validation.": "পরিধির বাইরে: নতুন data সংগ্রহ, ক্লিনিক্যাল যাচাই।",
+"Measure: accuracy as reported, and balanced accuracy with repeated cross-validation.": "পরিমাপ: প্রকাশিত হিসেবে accuracy, এবং বারবার cross-validation-সহ balanced accuracy।"
 });
 
 /* learning levels: new Beginner/Expert text (GUB/_tools/levels) */
